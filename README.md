@@ -4,6 +4,18 @@
 
 I run **Geniusx6 Tech** (1.1M+ views) — practical tech, home servers, media servers, and making AI run fast on hardware normal people already own. No cloud required, no hype: if it doesn't work on a real desk in a real house, I'm not interested.
 
+[![YouTube](https://img.shields.io/badge/YouTube-Geniusx6_Tech-red?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@geniusx6)
+[![Views](https://img.shields.io/badge/Views-1.1M%2B-red?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@geniusx6)
+[![Videos](https://img.shields.io/badge/Videos-695-red?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@geniusx6/videos)
+
+## 📺 [Geniusx6 Tech on YouTube](https://www.youtube.com/@geniusx6)
+
+**[@geniusx6](https://www.youtube.com/@geniusx6)** — 1.1M+ views · ~1,780 subscribers · 695 videos
+
+Practical tech tips, homelab and media-server builds, and local-AI experiments — the same projects you see in my repos here, shown working on real hardware.
+
+👉 **[Subscribe to Geniusx6 Tech](https://www.youtube.com/@geniusx6?sub_confirmation=1)** and join the ride.
+
 ---
 
 ## 🚀 Featured projects
@@ -27,7 +39,7 @@ A dashboard for watching over a home server — services, health, and status in 
 - 🤖 Local LLMs & offline personal assistants on low-end GPUs
 - 🎬 Automated video editing pipelines (Whisper + LLM + FFmpeg)
 - 🏠 Homelab automation, monitoring, and self-hosting
-- 📺 Geniusx6 Tech — tech tips that actually help
+- 📺 [Geniusx6 Tech on YouTube](https://www.youtube.com/@geniusx6) — tech tips that actually help
 
 ---
 
