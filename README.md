@@ -1,8 +1,10 @@
-# 👋 G'day, I'm GeniusX6 (Adhip Pandey)
+# Adhip Pandey (GeniusX6) on GitHub
 
-**Tech creator · homelab builder · local-AI tinkerer**
+**Adhip Pandey** — also known as **GeniusX6**, creator of **Geniusx6 Tech** — builds free, unlimited open-source apps, homelab tools and local-AI software. This is the official GitHub profile of Adhip Pandey (@Geniusx6techtips).
 
-I run **Geniusx6 Tech** (1.1M+ views) — practical tech, home servers, media servers, and making AI run fast on hardware normal people already own. No cloud required, no hype: if it doesn't work on a real desk in a real house, I'm not interested.
+G'day! I run **Geniusx6 Tech** on YouTube (1.1M+ views) — practical tech, home servers, media servers, and making AI run fast on hardware normal people already own. No cloud required, no hype: if it doesn't work on a real desk in a real house, I'm not interested.
+
+🌐 **Website:** [Adhip Pandey (GeniusX6) — GitHub projects](https://geniusx6techtips.github.io/) · 📺 **YouTube:** [Geniusx6 Tech @geniusx6](https://www.youtube.com/@geniusx6)
 
 [![YouTube](https://img.shields.io/badge/YouTube-Geniusx6_Tech-red?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@geniusx6)
 [![Views](https://img.shields.io/badge/Views-1.1M%2B-red?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@geniusx6)
@@ -12,7 +14,7 @@ I run **Geniusx6 Tech** (1.1M+ views) — practical tech, home servers, media se
 [![Watchtower stars](https://img.shields.io/github/stars/Geniusx6techtips/Watchtower?style=for-the-badge&logo=github&label=Watchtower%20stars)](https://github.com/Geniusx6techtips/Watchtower/stargazers)
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Geniusx6techtips&show_icons=true&theme=tokyonight&hide_border=true" alt="GeniusX6 GitHub stats" />
+  <img src="https://github-readme-stats.vercel.app/api?username=Geniusx6techtips&show_icons=true&theme=tokyonight&hide_border=true" alt="Adhip Pandey GitHub stats" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Geniusx6techtips&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
 </p>
 
@@ -30,7 +32,19 @@ Practical tech tips, homelab and media-server builds, and local-AI experiments �
 
 ---
 
-## 🚀 Featured projects
+## 🚀 Featured projects by Adhip Pandey (GeniusX6)
+
+### 📱 [GX6 Remote](https://github.com/Geniusx6techtips/gx6-remote)
+**Completely free and unlimited open-source remote desktop — Linux, Windows, Android.**
+No tiers, no account, no limits. By Adhip Pandey (GeniusX6).
+
+### 📸 [GX6 Cam](https://github.com/Geniusx6techtips/gx6-cam)
+**iPhone-look, native-quality camera for Android — completely free and unlimited.**
+A GX6 ecosystem app by Adhip Pandey (GeniusX6), built toward the future GX6 OS.
+
+### 🔊 [GX6 Sound](https://github.com/Geniusx6techtips/gx6-sound)
+**Free unlimited Android equaliser with iPhone-style presets.**
+Phone scan and smart recommendations, by Adhip Pandey (GeniusX6).
 
 ### ⚡ [GX6 Turbo](https://github.com/Geniusx6techtips/gx6-turbo)
 **Run a bigger LLM on the GPU you already own — as fast as physics allows.**
