@@ -7,6 +7,18 @@ I run **Geniusx6 Tech** (1.1M+ views) — practical tech, home servers, media se
 [![YouTube](https://img.shields.io/badge/YouTube-Geniusx6_Tech-red?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@geniusx6)
 [![Views](https://img.shields.io/badge/Views-1.1M%2B-red?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@geniusx6)
 [![Videos](https://img.shields.io/badge/Videos-695-red?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@geniusx6/videos)
+[![GitHub followers](https://img.shields.io/github/followers/Geniusx6techtips?style=for-the-badge&logo=github&label=Followers)](https://github.com/Geniusx6techtips?tab=followers)
+[![GX6 Turbo stars](https://img.shields.io/github/stars/Geniusx6techtips/gx6-turbo?style=for-the-badge&logo=github&label=GX6%20Turbo%20stars)](https://github.com/Geniusx6techtips/gx6-turbo/stargazers)
+[![Watchtower stars](https://img.shields.io/github/stars/Geniusx6techtips/Watchtower?style=for-the-badge&logo=github&label=Watchtower%20stars)](https://github.com/Geniusx6techtips/Watchtower/stargazers)
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Geniusx6techtips&show_icons=true&theme=tokyonight&hide_border=true" alt="GeniusX6 GitHub stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Geniusx6techtips&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Geniusx6techtips&theme=tokyo-night&hide_border=true" alt="Contribution activity" />
+</p>
 
 ## 📺 [Geniusx6 Tech on YouTube](https://www.youtube.com/@geniusx6)
 
