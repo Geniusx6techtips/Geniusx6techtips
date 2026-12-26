@@ -28,6 +28,8 @@ G'day! I run **Geniusx6 Tech** on YouTube (1.1M+ views) — practical tech, home
 
 His information-technology work covers **homelab and self-hosting** (Proxmox, Synology, Home Assistant, Jellyfin, Tailscale), **media servers**, **networking**, **video automation** with FFmpeg and Whisper, and **local AI** — running LLMs fast on affordable GPUs with Ollama and llama.cpp, including MoE expert offloading and speculative decoding. Everything is tested on real hardware and shared free: no cloud required, no paywalls.
 
+On **[Geniusx6 Tech](https://www.youtube.com/@geniusx6)** on YouTube (695 videos, 1.1M+ views), Adhip Pandey publishes hands-on tech tutorials and app, product and gadget reviews: the best free and open-source **Android apps**, **Android customisation and launchers**, **Termux and Linux on Android**, coding on a phone, **Plex and media servers**, privacy and firewall tools such as NetGuard, AirPods-with-Android setup and troubleshooting, phone-to-PC linking and wireless PC monitoring, AI apps such as Gemini on mobile, and practical smartphone tips for Android and iOS.
+
 ---
 
 
