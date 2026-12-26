@@ -22,6 +22,14 @@ G'day! I run **Geniusx6 Tech** on YouTube (1.1M+ views) — practical tech, home
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=Geniusx6techtips&theme=tokyo-night&hide_border=true" alt="Contribution activity" />
 </p>
 
+## 👨‍💻 About Adhip Pandey (GeniusX6)
+
+**Adhip Pandey (GeniusX6)** is an Australia-based tech creator and builder behind **Geniusx6 Tech** (1.1M+ YouTube views, 695 videos). With diplomas in **Management and IT** and **11 years leading teams of up to 70 people**, he builds practical, free and unlimited open-source software for real people — **GX6 Remote, GX6 Cam, GX6 Sound, GX6 Turbo and Watchtower**.
+
+His technical work focuses on **Android, Linux and Windows apps**, **homelab and self-hosting** (Proxmox, Synology, Home Assistant, Jellyfin, Tailscale), **media servers**, **video automation**, and **running local AI / LLMs fast on affordable GPUs** with Ollama and llama.cpp. No cloud required, no paywalls, no hype — everything is tested on real hardware in a real house, then shared free so anyone can use it.
+
+---
+
 ## 📺 [Geniusx6 Tech on YouTube](https://www.youtube.com/@geniusx6)
 
 **[@geniusx6](https://www.youtube.com/@geniusx6)** — 1.1M+ views · ~1,780 subscribers · 695 videos
